@@ -1,4 +1,4 @@
-## Welcome to the toDoListProject wiki!
+Welcome to the toDoListProject wiki!
 
 # Use the To-Do List
 * [Adding a Task](https://github.com/iagohribeiro/toDoListProject/wiki/Features#adding-a-task)
