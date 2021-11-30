@@ -1,5 +1,3 @@
-## Adding a Task
-
 * To add a task, simply write the task description, select the priority of that task and press the return button or click on the Submit button.
 [[https://github.com/iagohribeiro/toDoListProject/blob/master/repoImg/addTask.png|width=800px|align="left"]]
 
